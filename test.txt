@@ -1,0 +1,11 @@
+# 1. Отримання картинки
+curl -v -X GET http://localhost:3000/200 --output 200.jpg
+
+# 2. Запис/заміна картинки
+curl -v -X PUT http://localhost:3000/201 -H "Content-Type: image/jpeg" --data-binary "@200.jpg"
+
+# 3. Видалення картинки з кешу
+curl -v -X DELETE http://localhost:3000/201
+
+# 4. Перевірка невідомого методу
+curl -v -X POST http://localhost:3000/200
